@@ -1,3 +1,7 @@
 Initial file
 Implement the login functionality
+<<<<<<< HEAD
 Development branch change
+=======
+Feature branch change
+>>>>>>> feature/login
